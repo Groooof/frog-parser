@@ -1,0 +1,17 @@
+[project]
+name = "frog-parser"
+version = "0.1.0"
+description = "Add your description here"
+requires-python = "~=3.12.0"
+dependencies = [
+    "furl==2.1.4",
+    "lxml==6.0.2",
+    "requests==2.32.5",
+    "tenacity==8.5.0",
+]
+
+[dependency-groups]
+dev = [
+    "mypy==1.18.2",
+    "ruff==0.12.7",
+]
